@@ -58,14 +58,4 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=danielbarbeytotorres&theme=tokyo-night&hide_border=true&area=true" />
 </div>
 <br/>
-## 🎯 En qué estoy ahora mismo
- 
-- 🔐 Preparando el **Tema 1 del Bloque I** de la oposición GSI (TIC A2)
-- ☁️ Rematando **AWS Cloud Practitioner** y **AZ-900**
-- 🧪 Puliendo portfolio técnico y candidaturas a prácticas en Cloud Security / DevSecOps
-<br/>
-<div align="center">
-![Visitas](https://komarev.com/ghpvc/?username=danielbarbeytotorres&style=for-the-badge&color=58A6FF&label=VISITAS+AL+PERFIL)
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" />
 </div>
